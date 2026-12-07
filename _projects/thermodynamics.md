@@ -8,7 +8,7 @@ technologies: pen and paper
 
 
 
-image: /assets/images/no_slfs.png
+image: /assets/ac.jpeg
 
 ---
 
