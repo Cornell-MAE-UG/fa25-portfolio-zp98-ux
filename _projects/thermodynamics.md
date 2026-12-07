@@ -40,7 +40,7 @@ image: /assets/ac.jpeg
 
 Problem Statement: Instead of using R134a,the system is redesigned to use R1234yf. What changes when we switch from one refrigerant to another? What is the performance of the replacement system? The replacement system will maintain the same evaporator cooling capacity and same evaporator and condensor saturation temperatures.
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vRhUdqWu9RVjenRHZIrhPu8TpY6T2tYA-HOwbH7CR6nJ0UXd8kRjf_16qlmTsXqfFgEmePHeffpiS8o/pub?embedded=true" width="100%" height="600px"></iframe>
+<embed src="{{ '/assets/acdoc.pdf' | relative_url }}" type="application/pdf" style="width: 100%; height: 600px">
 
 </body>
 </html>
